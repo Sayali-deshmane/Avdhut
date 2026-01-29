@@ -37,5 +37,5 @@ Feature:
       And wait for 2 second
       Examples:
       |FN  | LN | pin|Expected message|
-      |abc | bc | 123|Thank you for your order!|
-     | xt  | uy | 90|Thank you for your order!|
+      |abc | bc | uu|Thank you for your order!|
+     | xt  | uy | hi|Thank you for your order!|

@@ -89,8 +89,8 @@ public class swaglab {
     }
 
     @And("user enter pincode {string}")
-    public void userEnterPincode(String tt) {
-        check.setCode(tt);
+    public void userEnterPincode(String pinn) {
+        check.setCode(pinn);
     }
 
     @And("user click on submit button")

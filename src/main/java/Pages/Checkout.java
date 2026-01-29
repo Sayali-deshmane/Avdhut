@@ -33,7 +33,7 @@ public class Checkout {
     }
     public void setCode(String pincode)
     {
-        code.sendKeys();
+        code.sendKeys(pincode);
     }
     public void clickSubmit()
     {
